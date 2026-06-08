@@ -1,0 +1,29 @@
+<div class="container">
+
+  <h1>Angular Interactive Homepage</h1>
+
+  <p class="description">
+    Click the button below to display Angular learning information.
+  </p>
+
+  <button (click)="displayText()">
+    Click Here
+  </button>
+
+  @if (showMessage) {
+    <div class="message">
+
+      <h2>Welcome to Angular Application!</h2>
+
+      <ul>
+        <li>Build responsive web pages using Angular Components.</li>
+        <li>Implement component rendering using Angular CLI.</li>
+        <li>Run Angular projects locally on port 4200.</li>
+        <li>Create reusable UI components for better development.</li>
+        <li>Use data binding and directives for dynamic content.</li>
+      </ul>
+
+    </div>
+  }
+
+</div>
